@@ -1,0 +1,407 @@
+[
+  {
+    "id": "cs-fundamentals-001",
+    "title": "计算机科学导论",
+    "domain": "计算机科学",
+    "difficulty": "入门",
+    "duration_hours": 40,
+    "prerequisites": [],
+    "tags": ["计算机基础", "算法思维", "入门"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "CS50 - Harvard", "url": "https://cs50.harvard.edu"},
+      {"name": "计算机科学速成课", "url": "https://www.bilibili.com/video/BV1EW411u7th"}
+    ],
+    "description": "涵盖计算机科学基础概念，包括算法、数据结构、编程基础等，适合零基础学习者。"
+  },
+  {
+    "id": "cs-fundamentals-002",
+    "title": "Python 编程基础",
+    "domain": "计算机科学",
+    "difficulty": "入门",
+    "duration_hours": 50,
+    "prerequisites": [],
+    "tags": ["Python", "编程", "入门"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "Python官方教程", "url": "https://docs.python.org/3/tutorial"},
+      {"name": "廖雪峰Python教程", "url": "https://liaoxuefeng.com/books/python"}
+    ],
+    "description": "从零开始学习Python编程，掌握变量、循环、函数、面向对象等核心概念。"
+  },
+  {
+    "id": "cs-fundamentals-003",
+    "title": "数据结构与算法",
+    "domain": "计算机科学",
+    "difficulty": "中级",
+    "duration_hours": 80,
+    "prerequisites": ["cs-fundamentals-002"],
+    "tags": ["数据结构", "算法", "LeetCode"],
+    "resource_type": "书籍",
+    "resources": [
+      {"name": "算法导论", "url": "https://mitpress.mit.edu/books/introduction-algorithms"},
+      {"name": "LeetCode", "url": "https://leetcode.com"}
+    ],
+    "description": "深入学习常见数据结构（数组、链表、树、图）和经典算法（排序、搜索、动态规划）。"
+  },
+  {
+    "id": "cs-fundamentals-004",
+    "title": "操作系统原理",
+    "domain": "计算机科学",
+    "difficulty": "中级",
+    "duration_hours": 60,
+    "prerequisites": ["cs-fundamentals-001"],
+    "tags": ["操作系统", "进程管理", "内存管理"],
+    "resource_type": "书籍",
+    "resources": [
+      {"name": "OSTEP", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP"},
+      {"name": "MIT 6.828", "url": "https://pdos.csail.mit.edu/6.828"}
+    ],
+    "description": "学习操作系统核心概念：进程与线程、内存管理、文件系统、I/O系统等。"
+  },
+  {
+    "id": "cs-fundamentals-005",
+    "title": "计算机网络",
+    "domain": "计算机科学",
+    "difficulty": "中级",
+    "duration_hours": 55,
+    "prerequisites": ["cs-fundamentals-001"],
+    "tags": ["网络", "TCP/IP", "HTTP"],
+    "resource_type": "书籍",
+    "resources": [
+      {"name": "计算机网络：自顶向下方法", "url": "https://gaia.cs.umass.edu/kurose_ross"},
+      {"name": "小林coding-网络", "url": "https://xiaolincoding.com/network"}
+    ],
+    "description": "从应用层到物理层全面理解计算机网络协议栈，重点掌握TCP/IP和HTTP。"
+  },
+  {
+    "id": "frontend-001",
+    "title": "HTML与CSS基础",
+    "domain": "前端开发",
+    "difficulty": "入门",
+    "duration_hours": 30,
+    "prerequisites": [],
+    "tags": ["HTML", "CSS", "前端", "入门"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "MDN Web Docs", "url": "https://developer.mozilla.org"},
+      {"name": "freeCodeCamp", "url": "https://www.freecodecamp.org"}
+    ],
+    "description": "学习网页基本结构与样式设计，掌握HTML语义化标签和CSS布局技术。"
+  },
+  {
+    "id": "frontend-002",
+    "title": "JavaScript核心",
+    "domain": "前端开发",
+    "difficulty": "中级",
+    "duration_hours": 60,
+    "prerequisites": ["frontend-001"],
+    "tags": ["JavaScript", "ES6+", "前端"],
+    "resource_type": "书籍",
+    "resources": [
+      {"name": "JavaScript高级程序设计", "url": "https://www.amazon.com/dp/0136204015"},
+      {"name": "现代JavaScript教程", "url": "https://javascript.info"}
+    ],
+    "description": "深入JavaScript语言核心，包括原型链、闭包、异步编程、ES6+新特性等。"
+  },
+  {
+    "id": "frontend-003",
+    "title": "React框架入门",
+    "domain": "前端开发",
+    "difficulty": "中级",
+    "duration_hours": 50,
+    "prerequisites": ["frontend-002"],
+    "tags": ["React", "前端", "组件化"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "React官方文档", "url": "https://react.dev"},
+      {"name": "React小书", "url": "https://huziketang.com/books/react"}
+    ],
+    "description": "学习React核心概念：JSX、组件、Hooks、状态管理、路由等，构建单页应用。"
+  },
+  {
+    "id": "frontend-004",
+    "title": "Vue.js框架",
+    "domain": "前端开发",
+    "difficulty": "中级",
+    "duration_hours": 45,
+    "prerequisites": ["frontend-002"],
+    "tags": ["Vue", "前端", "响应式"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "Vue.js官方文档", "url": "https://vuejs.org"},
+      {"name": "Vue Mastery", "url": "https://www.vuemastery.com"}
+    ],
+    "description": "掌握Vue.js响应式原理、组合式API、Vuex/Pinia状态管理、Vue Router等。"
+  },
+  {
+    "id": "frontend-005",
+    "title": "前端工程化与工具链",
+    "domain": "前端开发",
+    "difficulty": "进阶",
+    "duration_hours": 35,
+    "prerequisites": ["frontend-003", "frontend-004"],
+    "tags": ["Webpack", "Vite", "CI/CD", "前端工程化"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "Webpack官方文档", "url": "https://webpack.js.org"},
+      {"name": "Vite官方文档", "url": "https://vitejs.dev"}
+    ],
+    "description": "学习前端构建工具（Webpack/Vite）、代码规范（ESLint/Prettier）、自动化测试与CI/CD。"
+  },
+  {
+    "id": "backend-001",
+    "title": "Python Web开发 (Django/Flask)",
+    "domain": "后端开发",
+    "difficulty": "中级",
+    "duration_hours": 55,
+    "prerequisites": ["cs-fundamentals-002"],
+    "tags": ["Python", "Django", "Flask", "后端"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "Django官方文档", "url": "https://docs.djangoproject.com"},
+      {"name": "Flask Mega Tutorial", "url": "https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world"}
+    ],
+    "description": "学习使用Django或Flask构建Web应用，掌握MVC架构、RESTful API设计、数据库ORM等。"
+  },
+  {
+    "id": "backend-002",
+    "title": "数据库设计与SQL",
+    "domain": "后端开发",
+    "difficulty": "中级",
+    "duration_hours": 45,
+    "prerequisites": ["cs-fundamentals-001"],
+    "tags": ["MySQL", "PostgreSQL", "SQL", "数据库"],
+    "resource_type": "书籍",
+    "resources": [
+      {"name": "SQL必知必会", "url": "https://www.amazon.com/dp/0135182788"},
+      {"name": "MySQL官方文档", "url": "https://dev.mysql.com/doc"}
+    ],
+    "description": "掌握关系型数据库设计范式、SQL查询优化、索引原理、事务与并发控制。"
+  },
+  {
+    "id": "backend-003",
+    "title": "Redis缓存与消息队列",
+    "domain": "后端开发",
+    "difficulty": "进阶",
+    "duration_hours": 30,
+    "prerequisites": ["backend-002"],
+    "tags": ["Redis", "消息队列", "缓存", "后端"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "Redis官方文档", "url": "https://redis.io/docs"},
+      {"name": "RabbitMQ教程", "url": "https://www.rabbitmq.com/getstarted.html"}
+    ],
+    "description": "学习Redis数据结构与应用场景、缓存策略、消息队列（RabbitMQ/Kafka）的使用。"
+  },
+  {
+    "id": "ai-001",
+    "title": "机器学习基础",
+    "domain": "人工智能",
+    "difficulty": "中级",
+    "duration_hours": 70,
+    "prerequisites": ["cs-fundamentals-002", "cs-fundamentals-003"],
+    "tags": ["机器学习", "scikit-learn", "AI"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "吴恩达机器学习", "url": "https://www.coursera.org/learn/machine-learning"},
+      {"name": "Hands-On ML", "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967"}
+    ],
+    "description": "系统学习监督学习、无监督学习、模型评估与选择、特征工程等机器学习核心概念。"
+  },
+  {
+    "id": "ai-002",
+    "title": "深度学习与神经网络",
+    "domain": "人工智能",
+    "difficulty": "进阶",
+    "duration_hours": 80,
+    "prerequisites": ["ai-001"],
+    "tags": ["深度学习", "PyTorch", "CNN", "RNN"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "吴恩达深度学习", "url": "https://www.coursera.org/specializations/deep-learning"},
+      {"name": "动手学深度学习", "url": "https://d2l.ai"}
+    ],
+    "description": "深入学习神经网络、CNN、RNN、Transformer架构，掌握PyTorch框架实战。"
+  },
+  {
+    "id": "ai-003",
+    "title": "自然语言处理 (NLP)",
+    "domain": "人工智能",
+    "difficulty": "进阶",
+    "duration_hours": 65,
+    "prerequisites": ["ai-002"],
+    "tags": ["NLP", "Transformer", "BERT", "LLM"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "CS224N", "url": "https://web.stanford.edu/class/cs224n"},
+      {"name": "Hugging Face教程", "url": "https://huggingface.co/learn"}
+    ],
+    "description": "学习NLP核心技术：文本处理、词嵌入、注意力机制、预训练语言模型、大语言模型等。"
+  },
+  {
+    "id": "ai-004",
+    "title": "计算机视觉",
+    "domain": "人工智能",
+    "difficulty": "进阶",
+    "duration_hours": 60,
+    "prerequisites": ["ai-002"],
+    "tags": ["CV", "图像处理", "目标检测", "GAN"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "CS231N", "url": "https://cs231n.stanford.edu"},
+      {"name": "OpenCV教程", "url": "https://docs.opencv.org"}
+    ],
+    "description": "学习图像分类、目标检测、图像分割、生成对抗网络等计算机视觉核心技术。"
+  },
+  {
+    "id": "ai-005",
+    "title": "大语言模型与RAG技术",
+    "domain": "人工智能",
+    "difficulty": "高级",
+    "duration_hours": 40,
+    "prerequisites": ["ai-003"],
+    "tags": ["LLM", "RAG", "向量数据库", "LangChain"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "LangChain文档", "url": "https://docs.langchain.com"},
+      {"name": "RAG论文综述", "url": "https://arxiv.org/abs/2312.10997"}
+    ],
+    "description": "学习大语言模型应用开发，掌握Prompt Engineering、RAG架构、向量检索、Agent构建等。"
+  },
+  {
+    "id": "devops-001",
+    "title": "Linux基础与Shell编程",
+    "domain": "DevOps",
+    "difficulty": "入门",
+    "duration_hours": 35,
+    "prerequisites": [],
+    "tags": ["Linux", "Shell", "运维", "入门"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "鸟哥的Linux私房菜", "url": "https://linux.vbird.org"},
+      {"name": "Linux命令大全", "url": "https://man.linuxde.net"}
+    ],
+    "description": "掌握Linux常用命令、文件系统、权限管理、Shell脚本编写等运维基础知识。"
+  },
+  {
+    "id": "devops-002",
+    "title": "Docker容器化技术",
+    "domain": "DevOps",
+    "difficulty": "中级",
+    "duration_hours": 30,
+    "prerequisites": ["devops-001"],
+    "tags": ["Docker", "容器", "DevOps"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "Docker官方文档", "url": "https://docs.docker.com"},
+      {"name": "Docker从入门到实践", "url": "https://yeasy.gitbook.io/docker_practice"}
+    ],
+    "description": "学习Docker容器技术：镜像构建、容器编排、Docker Compose、Dockerfile最佳实践。"
+  },
+  {
+    "id": "devops-003",
+    "title": "Kubernetes容器编排",
+    "domain": "DevOps",
+    "difficulty": "高级",
+    "duration_hours": 50,
+    "prerequisites": ["devops-002"],
+    "tags": ["Kubernetes", "K8s", "容器编排", "微服务"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "Kubernetes官方文档", "url": "https://kubernetes.io/docs"},
+      {"name": "K8s实战", "url": "https://www.kubernetesbyexample.com"}
+    ],
+    "description": "掌握Kubernetes核心概念：Pod、Service、Deployment、ConfigMap、Ingress等，实现容器化应用编排。"
+  },
+  {
+    "id": "mobile-001",
+    "title": "Android开发入门",
+    "domain": "移动开发",
+    "difficulty": "中级",
+    "duration_hours": 60,
+    "prerequisites": ["cs-fundamentals-002"],
+    "tags": ["Android", "Kotlin", "移动开发"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "Android官方教程", "url": "https://developer.android.com/courses"},
+      {"name": "Kotlin官方教程", "url": "https://kotlinlang.org/docs"}
+    ],
+    "description": "学习Android应用开发基础，掌握Kotlin语言、Jetpack组件、UI设计等。"
+  },
+  {
+    "id": "mobile-002",
+    "title": "iOS开发入门 (Swift)",
+    "domain": "移动开发",
+    "difficulty": "中级",
+    "duration_hours": 60,
+    "prerequisites": ["cs-fundamentals-002"],
+    "tags": ["iOS", "Swift", "移动开发"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "Swift官方教程", "url": "https://docs.swift.org/swift-book"},
+      {"name": "Stanford CS193p", "url": "https://cs193p.sites.stanford.edu"}
+    ],
+    "description": "学习iOS应用开发，掌握Swift语言、SwiftUI、UIKit等Apple开发生态。"
+  },
+  {
+    "id": "mobile-003",
+    "title": "Flutter跨平台开发",
+    "domain": "移动开发",
+    "difficulty": "中级",
+    "duration_hours": 50,
+    "prerequisites": ["cs-fundamentals-002"],
+    "tags": ["Flutter", "Dart", "跨平台", "移动开发"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "Flutter官方文档", "url": "https://docs.flutter.dev"},
+      {"name": "Flutter实战", "url": "https://book.flutterchina.club"}
+    ],
+    "description": "学习Flutter框架进行跨平台移动应用开发，掌握Dart语言、Widget体系、状态管理等。"
+  },
+  {
+    "id": "security-001",
+    "title": "网络安全基础",
+    "domain": "网络安全",
+    "difficulty": "中级",
+    "duration_hours": 45,
+    "prerequisites": ["cs-fundamentals-001", "cs-fundamentals-005"],
+    "tags": ["网络安全", "渗透测试", "Web安全"],
+    "resource_type": "视频",
+    "resources": [
+      {"name": "Web安全学习路径", "url": "https://portswigger.net/web-security"},
+      {"name": "HackTheBox", "url": "https://www.hackthebox.com"}
+    ],
+    "description": "学习网络安全基础知识：Web漏洞（SQL注入、XSS、CSRF）、加密基础、安全编码实践。"
+  },
+  {
+    "id": "data-001",
+    "title": "数据分析与可视化",
+    "domain": "数据科学",
+    "difficulty": "中级",
+    "duration_hours": 50,
+    "prerequisites": ["cs-fundamentals-002"],
+    "tags": ["数据分析", "Pandas", "可视化", "Matplotlib"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "Pandas官方文档", "url": "https://pandas.pydata.org/docs"},
+      {"name": "Kaggle Learn", "url": "https://www.kaggle.com/learn"}
+    ],
+    "description": "掌握数据分析流程，学习Pandas数据处理、Matplotlib/Seaborn可视化、统计分析方法。"
+  },
+  {
+    "id": "data-002",
+    "title": "大数据技术栈 (Hadoop/Spark)",
+    "domain": "数据科学",
+    "difficulty": "高级",
+    "duration_hours": 55,
+    "prerequisites": ["data-001"],
+    "tags": ["大数据", "Hadoop", "Spark", "数据工程"],
+    "resource_type": "文档",
+    "resources": [
+      {"name": "Apache Spark官方文档", "url": "https://spark.apache.org/docs"},
+      {"name": "Hadoop官方文档", "url": "https://hadoop.apache.org/docs"}
+    ],
+    "description": "学习大数据处理框架：HDFS、MapReduce、Spark Core/SQL/Streaming，构建数据管道。"
+  }
+]
